@@ -1,6 +1,6 @@
 numbers = [1, 2, 3, 4, 5]
 rotated = []
-
+k=2
 # 1. Get the last element and place it first
 last_item = numbers[len(numbers) - 1]
 rotated.append(last_item)
